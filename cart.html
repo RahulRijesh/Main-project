@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart | Lumiere Shop</title>
+  <meta name="description" content="View items in your shopping cart.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">LUMIERE.</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">My Cart</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1 class="section-title">My Cart</h1>
+    
+    <div class="cart-container">
+      <div id="cart-items" class="cart-list">
+        <!-- Cart items will be injected here -->
+      </div>
+      
+      <div class="cart-summary" id="cart-summary" style="display: none;">
+        <h3>Order Summary</h3>
+        <div class="summary-row">
+          <span>Total:</span>
+          <span id="cart-total" class="total-price">₹0.00</span>
+        </div>
+        <button class="btn-primary" onclick="alert('Thank you for shopping with Lumiere! This is a demo.')">Proceed to Checkout</button>
+        <button class="btn-secondary" onclick="clearCart()">Clear Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lumiere Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
